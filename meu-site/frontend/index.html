@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organiza | Cabe no seu mês?</title>
+  <meta name="description" content="Arraste, escolha o valor e veja como ficam seus próximos meses antes de comprar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="#topo" class="logo"><i class="light"><b></b><b></b><b></b></i>Organiza</a>
+      <nav class="links" aria-label="Principal">
+        <a href="#como">Como funciona</a>
+        <a href="#recursos">Recursos</a>
+      </nav>
+      <a href="#final" class="btn btn-sm" data-magnetic>Começar</a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <h1>Cabe no seu mês?</h1>
+        <p>Arraste, escolha o valor e veja como ficam os próximos 6 meses antes de comprar. Sem planilha, sem susto no fim do mês.</p>
+        <div class="actions">
+          <a href="#final" class="btn" data-magnetic>Quero testar</a>
+          <a href="#como" class="btn btn-ghost">Ver como funciona</a>
+        </div>
+      </div>
+
+      <div class="card sim" data-tilt>
+        <div class="ctrl"><label for="valor">Valor da compra <output id="valorOut">R$ 1.800</output></label>
+          <input type="range" id="valor" min="100" max="5000" step="50" value="1800"></div>
+        <div class="ctrl"><label for="parc">Parcelas <output id="parcOut">6x</output></label>
+          <input type="range" id="parc" min="1" max="12" value="6"></div>
+        <div class="bars" id="bars" role="img" aria-label="Saldo previsto para cada um dos próximos 6 meses"></div>
+        <p class="verdict" id="verdict" aria-live="polite"></p>
+        <p class="sim-note">Exemplo com renda de R$ 1.500, gastos fixos de R$ 700 e uma parcela de R$ 150 que termina no mês 3.</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Posso comprar?</span><span>Cabe no mês?</span><span>Vale parcelar?</span>
+        <span>Posso comprar?</span><span>Cabe no mês?</span><span>Vale parcelar?</span>
+      </div>
+    </div>
+
+    <section class="section wrap" id="como">
+      <h2 class="reveal">Três passos até a resposta</h2>
+      <ol class="steps">
+        <li class="reveal"><span class="num">1</span><h3>Conte o que entra e o que sai</h3><p>Anote sua renda e seus gastos em poucos toques.</p></li>
+        <li class="reveal" style="--d:.1s"><span class="num">2</span><h3>Cadastre suas parcelas</h3><p>O Organiza sabe em que mês cada uma termina.</p></li>
+        <li class="reveal" style="--d:.2s"><span class="num">3</span><h3>Simule a compra</h3><p>Valor e parcelas. O semáforo responde mês a mês.</p></li>
+      </ol>
+    </section>
+
+    <section class="section wrap" id="recursos">
+      <h2 class="reveal">Feito para quem quer entender o próprio dinheiro</h2>
+      <div class="bento">
+        <div class="reveal b1"><article class="card c-blue" data-tilt><h3>Simulador de compra</h3><p>Veja o saldo dos próximos 6 meses com e sem a compra, lado a lado.</p></article></div>
+        <div class="reveal b2" style="--d:.08s"><article class="card c-yellow" data-tilt><h3>Peso das parcelas</h3><p>Quanto da renda já está comprometido nos meses que vêm.</p></article></div>
+        <div class="reveal b3" style="--d:.16s"><article class="card c-dark" data-tilt><h3>Renda que varia</h3><p>Faz bicos ou trabalha por conta? Simule com o menor valor que você costuma receber.</p></article></div>
+        <div class="reveal b4" style="--d:.24s"><article class="card c-green" data-tilt><h3>Metas com prazo</h3><p>Diga o que quer e em quantos meses. O Organiza calcula quanto guardar por mês.</p></article></div>
+      </div>
+    </section>
+
+    <section class="section wrap final reveal" id="final">
+      <h2>Descubra antes de comprar.</h2>
+      <p>O Organiza está em desenvolvimento. Em breve você poderá fazer sua primeira simulação completa aqui.</p>
+      <a href="#topo" class="btn" data-magnetic>Voltar ao simulador</a>
+    </section>
+  </main>
+
+  <footer class="wrap foot">Organiza. Projeto em desenvolvimento.</footer>
+
+  <button class="to-top" aria-label="Voltar ao topo" type="button">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
